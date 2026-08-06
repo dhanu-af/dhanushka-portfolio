@@ -86,6 +86,59 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
+    period: "Jan 2026 – Present",
+    duration: "7 mos",
+    location: "Gold Coast, Australia",
+    title: "AI Software & Web Developer",
+    org: "Freelance · Remote",
+    icon: "🤖",
+    highlights: [
+      "Design and develop AI-powered software and business automation platforms",
+      "Build modern web applications using Next.js, React, TypeScript, Tailwind CSS, and PostgreSQL",
+      "Create premium websites with responsive UI/UX and high-performance architecture",
+      "Integrate AI features such as intelligent assistants, document processing, workflow automation, and analytics",
+      "Deploy and manage applications on Vercel, including custom domains and cloud databases",
+      "Work directly with clients to gather requirements, design solutions, and deliver production-ready software",
+    ],
+    tags: [
+      "AI Development",
+      "Full-Stack Development",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "PostgreSQL",
+      "Vercel",
+      "Figma",
+      "UI/UX Design",
+      "API Integration",
+    ],
+  },
+  {
+    period: "Oct 2025 – Present",
+    duration: "10 mos",
+    location: "Yatala, Gold Coast, AU",
+    title: "Capsule & Blending Supervisor",
+    org: "Full-time · On-site",
+    icon: "🏭",
+    highlights: [
+      "Supervise capsule manufacturing and blending, ensuring production targets are achieved",
+      "Perform bottling line setup, machine troubleshooting, parameter adjustments, and operational improvements",
+      "Operate and monitor automatic capsule filling machines for capsule production",
+      "Support packaging operations and warehouse activities including material movement and inventory handling",
+      "Possess basic knowledge of gummy manufacturing equipment and gummy production processes",
+      "Conduct machine setup, cleaning, maintenance, reassembly, and troubleshooting to minimise downtime",
+      "Prepare and review SOPs, BMRs, batch records, production documentation, and compliance reports",
+      "Participate in production planning, scheduling, and coordination with cross-functional departments",
+      "Conduct HACCP validation and verification activities to maintain food/pharmaceutical safety standards",
+      "Ensure all manufacturing activities comply with GMP, safety, and quality requirements",
+      "Collaborate with QA, QC, Warehouse, Maintenance, and Production teams to improve operational efficiency",
+      "Train employees on SOPs, GMP requirements, safety procedures, and machine operation",
+      "Assist with audits, corrective actions, and continuous improvement initiatives",
+    ],
+  },
+  {
     period: "Oct 2024 – Oct 2025",
     duration: "1 yr 1 mo",
     location: "Yatala, Gold Coast, AU",
@@ -191,6 +244,23 @@ export const certifications = [
 ];
 
 export const skillGroups = [
+  {
+    category: "Technology & Development",
+    tags: [
+      "AI Development",
+      "Full-Stack Development",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "PostgreSQL",
+      "Vercel",
+      "Figma",
+      "UI/UX Design",
+      "API Integration",
+    ],
+  },
   {
     category: "Business & Entrepreneurship",
     tags: [
