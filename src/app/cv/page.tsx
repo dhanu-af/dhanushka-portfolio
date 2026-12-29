@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#ffffff", colorScheme: "light" };
 
 const h2 = "mt-4 mb-1.5 border-b border-neutral-300 pb-1 text-[11pt] font-bold break-after-avoid";
-const list = "mt-1 list-disc space-y-0.5 pl-4";
+const list = "mt-1 list-disc space-y-0.5 pl-4 [&>li]:break-inside-avoid";
 
 export default function CvPage() {
   return (
@@ -58,11 +58,11 @@ export default function CvPage() {
 
       <h2 className={h2}>Experience</h2>
       {experience.map((job) => (
-        <section key={job.title + job.period} className="mb-3 break-inside-avoid">
-          <h3 className="font-bold">
+        <section key={job.title + job.period} className="mb-3">
+          <h3 className="font-bold break-after-avoid">
             {job.title}, {job.org}
           </h3>
-          <p className="text-neutral-700">
+          <p className="text-neutral-700 break-after-avoid">
             {job.period} | {job.location}
           </p>
           {job.summary && <p className="mt-1">{job.summary}</p>}
