@@ -30,8 +30,8 @@ export const hero = {
 };
 
 export const facts = [
-  { value: "Zero", label: "Reactive maintenance requests in 11 months, across the two sections I supervised" },
-  { value: "10", label: "Food safety and quality certificates, including internal auditor training" },
+  { value: "Zero", label: "Reactive maintenance requests in over a year, across capsule and blending" },
+  { value: "10+", label: "Food safety and quality certificates, including internal auditor training" },
   { value: "13", label: "People led as a finance branch manager" },
   { value: "30+", label: "Software projects, from factory planning to finance and tax" },
 ];
@@ -42,8 +42,8 @@ export const results = [
     body: "Wrote the batch manufacturing records for blending, capsule filling and pouch packing. Each batch on those three lines is now fully documented and traceable.",
   },
   {
-    title: "Eleven months without reactive maintenance",
-    body: "Checked equipment condition every shift and acted on early signs of wear. In my 11 months as Encapsulation & Blending Supervisor, neither section raised a request for broken parts or reactive repairs.",
+    title: "Over a year without reactive maintenance",
+    body: "Checked equipment condition every shift and acted on early signs of wear. In over a year, neither the capsule nor the blending section has raised a request for broken parts or reactive repairs.",
   },
   {
     title: "Targets everyone can see",
@@ -346,6 +346,11 @@ export const education: { group: string; items: Credential[] }[] = [
 export const certifications: Credential[] = [
   {
     title: "Online Internal Food Safety Auditor – ISO 22000:2018 and ISO 19011:2018",
+    org: "SAI Global",
+    date: "Aug 2026",
+  },
+  {
+    title: "Exemplar Global-AU Management Systems Auditing (Certificate of Attainment)",
     org: "SAI Global",
     date: "Aug 2026",
   },

@@ -6,7 +6,7 @@ export function Results() {
     <Section
       id="results"
       title="What I changed on the floor"
-      intro="From my time as Encapsulation & Blending Supervisor, before I was promoted to Production Supervisor & Planner in August 2026."
+      intro="From my work as Encapsulation & Blending Supervisor and, since August 2026, as Production Supervisor & Planner."
     >
       <div className="grid gap-x-12 gap-y-12 sm:grid-cols-2">
         {results.map((r) => (
