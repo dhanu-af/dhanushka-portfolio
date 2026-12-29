@@ -1,4 +1,11 @@
-import { systems, systemsIntro, type SystemStatus } from "@/lib/data";
+import {
+  moreSystems,
+  moreSystemsNote,
+  moreSystemsTitle,
+  systems,
+  systemsIntro,
+  type SystemStatus,
+} from "@/lib/data";
 import { Section } from "./Section";
 
 const statusStyle: Record<SystemStatus, string> = {
@@ -40,6 +47,20 @@ export function Systems() {
           </li>
         ))}
       </ul>
+
+      <h3 className="mt-14 font-display text-3xl leading-tight">{moreSystemsTitle}</h3>
+      <p className="mt-2 text-muted">{moreSystemsNote}</p>
+      <dl className="mt-6 border-t border-line">
+        {moreSystems.map((m) => (
+          <div
+            key={m.industry}
+            className="grid gap-1 border-b border-line py-4 last:border-b-0 sm:grid-cols-[13rem_1fr] sm:gap-8"
+          >
+            <dt className="font-semibold text-gold">{m.industry}</dt>
+            <dd className="leading-relaxed text-soft">{m.items}</dd>
+          </div>
+        ))}
+      </dl>
     </Section>
   );
 }

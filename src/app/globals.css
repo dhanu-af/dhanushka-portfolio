@@ -61,7 +61,7 @@ li {
 @media print {
   @page {
     size: A4;
-    margin: 14mm 16mm;
+    margin: 12mm 15mm;
   }
 
   html,

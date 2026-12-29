@@ -5,6 +5,9 @@ import {
   education,
   experience,
   hero,
+  moreSystems,
+  moreSystemsNote,
+  moreSystemsTitle,
   person,
   results,
   siteUrl,
@@ -21,17 +24,18 @@ export const metadata: Metadata = {
 // Light scheme, otherwise the PDF page margins print black.
 export const viewport: Viewport = { themeColor: "#ffffff", colorScheme: "light" };
 
-const h2 = "mt-6 mb-2 border-b border-neutral-300 pb-1 text-[11pt] font-bold break-after-avoid";
+const h2 = "mt-4 mb-1.5 border-b border-neutral-300 pb-1 text-[11pt] font-bold break-after-avoid";
 const list = "mt-1 list-disc space-y-0.5 pl-4";
 
 export default function CvPage() {
   return (
-    <main className="mx-auto min-h-screen max-w-[210mm] bg-white p-8 text-[9.5pt] leading-[1.45] text-neutral-900 print:max-w-none print:p-0">
+    <main className="mx-auto min-h-screen max-w-[210mm] bg-white p-8 text-[9.2pt] leading-[1.4] text-neutral-900 print:max-w-none print:p-0">
       <h1 className="font-display text-[30pt] leading-none">{person.name}</h1>
       <p className="mt-2 text-[11pt] font-semibold">{person.role}</p>
       <p className="mt-1 text-neutral-700">
         {person.location} | <a href={`mailto:${person.email}`}>{person.email}</a> |{" "}
-        <a href={person.linkedin}>LinkedIn</a> | <a href={siteUrl}>{siteUrl.replace("https://", "")}</a>
+        <a href={`mailto:${person.email2}`}>{person.email2}</a> |{" "}
+        <a href={person.linkedin}>LinkedIn</a> | <a href={siteUrl} className="whitespace-nowrap">{siteUrl.replace("https://", "")}</a>
       </p>
 
       <h2 className={h2}>Profile</h2>
@@ -111,6 +115,10 @@ export default function CvPage() {
           </li>
         ))}
       </ul>
+      <p className="mt-2">
+        <strong>{moreSystemsTitle}.</strong> {moreSystemsNote}{" "}
+        {moreSystems.map((m) => `${m.industry}: ${m.items}.`).join(" ")}
+      </p>
 
       <h2 className={h2}>Ventures</h2>
       <ul className={list}>

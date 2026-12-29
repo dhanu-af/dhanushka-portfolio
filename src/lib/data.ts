@@ -9,6 +9,7 @@ export const person = {
   role: "Production Supervisor & Planner",
   location: "Gold Coast, Queensland",
   email: "khdanushka@gmail.com",
+  email2: "hello@askdhanu.com",
   linkedin: "https://www.linkedin.com/in/dhanushka-kariyawasam-473526325/",
   languages: "English, Sinhala",
 };
@@ -24,8 +25,8 @@ export const nav = [
 export const hero = {
   lead: "I know the whole operation, from the factory floor to the finances.",
   areas:
-    "Cleaning, production, machine setup and maintenance, troubleshooting, quality, auditing, management and operations, finance, marketing.",
-  sub: "I supervise and plan production in GMP supplement manufacturing, after 11 years in finance.",
+    "Facility, production, machine setup and maintenance, troubleshooting, quality, auditing, management and operations, finance, marketing.",
+  sub: "After 11 years in finance, rising to branch manager, I moved into manufacturing. Today I supervise and plan GMP production with a financier's eye for cost, risk and results.",
 };
 
 export const facts = [
@@ -41,7 +42,7 @@ export const results = [
   },
   {
     title: "Eleven months without reactive maintenance",
-    body: "Checked equipment condition every shift and acted on early signs of wear. In my first 11 months as supervisor, neither section raised a request for broken parts or reactive repairs.",
+    body: "Checked equipment condition every shift and acted on early signs of wear. In my 11 months as Blending & Capsule Supervisor, neither section raised a request for broken parts or reactive repairs.",
   },
   {
     title: "Targets everyone can see",
@@ -72,19 +73,29 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    period: "Oct 2025 – Present",
+    period: "Aug 2026 – Present",
     title: "Production Supervisor & Planner",
     org: "Supplement manufacturer (name on request)",
     location: "Yatala, QLD",
+    summary: "Promoted from Blending & Capsule Supervisor.",
+    points: [
+      "Plan and schedule production around people, capacity, raw materials and inventory",
+      "Supervise production against targets and track KPIs",
+      "Work with QA, QC, warehouse and maintenance to improve efficiency",
+    ],
+  },
+  {
+    period: "Oct 2025 – Aug 2026",
+    title: "Blending & Capsule Supervisor",
+    org: "Same supplement manufacturer",
+    location: "Yatala, QLD",
     summary: "Capsule manufacturing and blending, with support across bottling, packaging and warehouse.",
     points: [
-      "Supervise capsule manufacturing and blending against production targets",
-      "Plan and schedule production around people, capacity, raw materials and inventory",
-      "Set up, adjust and troubleshoot capsule filling machines and bottling lines",
-      "Prepare and review SOPs, batch manufacturing records and compliance reports",
-      "Carry out HACCP validation and verification, and support audits and corrective actions",
-      "Train operators in SOPs, GMP, safety and machine operation",
-      "Work with QA, QC, warehouse and maintenance to improve efficiency",
+      "Supervised capsule manufacturing and blending against production targets",
+      "Set up, adjusted and troubleshot capsule filling machines and bottling lines",
+      "Prepared and reviewed SOPs, batch manufacturing records and compliance reports",
+      "Carried out HACCP validation and verification, and supported audits and corrective actions",
+      "Trained operators in SOPs, GMP, safety and machine operation",
     ],
   },
   {
@@ -94,7 +105,7 @@ export const experience: ExperienceEntry[] = [
     location: "Remote",
     summary: "Independent work alongside my production role.",
     points: [
-      "Design and build web applications and AI tools, mainly for manufacturing operations",
+      "Design and build web applications and AI tools, for manufacturing, finance, tax and other industries",
       "Connect software to sensors, scales and controllers on the production floor",
       "Take projects from requirements through to live deployment",
     ],
@@ -141,7 +152,7 @@ export const experience: ExperienceEntry[] = [
 export type SystemStatus = "Live" | "Pilot" | "Prototype";
 
 export const systemsIntro =
-  "I design these tools around problems I see on the floor, and build them using AI-assisted development. Each one is marked with how far along it is.";
+  "I design these tools around real problems, most of them from the factory floor, and build them using AI-assisted development. Live means online and working.";
 
 export const systems: {
   name: string;
@@ -158,7 +169,7 @@ export const systems: {
     name: "Ask Dhanu",
     status: "Live",
     body: "A searchable library of manufacturing machine problems and their fixes, drawn from practical experience.",
-    href: "https://fixwise-iota.vercel.app",
+    href: "https://www.askdhanu.com",
   },
   {
     name: "BIOMETRIX",
@@ -176,6 +187,16 @@ export const systems: {
     body: "Detects power failures on site and sends alerts when power is lost and when it returns.",
   },
   {
+    name: "NEXORA Finance OS",
+    status: "Live",
+    body: "Finance and accounting platform with double-entry ledgers, Australian payroll and an AI assistant that drafts journal entries for a person to approve.",
+  },
+  {
+    name: "RefundPilot",
+    status: "Live",
+    body: "Australian tax return software. Reads uploaded documents, finds possible deductions and prepares the figures for review.",
+  },
+  {
     name: "Line Monitor",
     status: "Pilot",
     body: "Sensor-based run, stop and output tracking for OEE, starting with one bottling line.",
@@ -184,6 +205,28 @@ export const systems: {
     name: "Desiccant Dosing",
     status: "Prototype",
     body: "ESP32 and pneumatic add-on that doses one sachet per pouch. Bench tested, not yet commissioned on a machine.",
+  },
+];
+
+export const moreSystemsTitle = "More than 20 other software projects";
+export const moreSystemsNote = "Some are online and others are still in development.";
+
+export const moreSystems: { industry: string; items: string }[] = [
+  {
+    industry: "Manufacturing",
+    items:
+      "Shift KPI and OEE sheets, batch and order calculator, floor attendance and rosters, production schedule board, manufacturing ERP, blending and capsule operations, facility quality management, AI camera monitoring",
+  },
+  { industry: "Food safety", items: "Audit and compliance platform" },
+  { industry: "Lending", items: "Finance offer marketplace" },
+  { industry: "Real estate", items: "Property platforms for Australia and Sri Lanka" },
+  { industry: "Transport", items: "Taxi booking and goods delivery marketplace" },
+  { industry: "Agriculture", items: "Tea estate management" },
+  { industry: "Health and beauty", items: "AI nutrition calculator, salon booking marketplace" },
+  { industry: "Education", items: "University lecturer portfolio with student hub, training content library" },
+  {
+    industry: "Business and personal",
+    items: "AI knowledge assistant, digital agency website, personal planner, home library manager",
   },
 ];
 

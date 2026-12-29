@@ -11,12 +11,17 @@ export function Contact() {
           {contact.title}
         </h2>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-soft">{contact.lead}</p>
-        <a
-          href={`mailto:${person.email}`}
-          className="mt-10 inline-block font-display text-2xl text-gold underline decoration-1 underline-offset-8 transition-colors hover:text-foreground sm:text-4xl"
-        >
-          {person.email}
-        </a>
+        <div className="mt-10 flex flex-col items-start gap-5">
+          {[person.email, person.email2].map((email) => (
+            <a
+              key={email}
+              href={`mailto:${email}`}
+              className="font-display text-2xl text-gold underline decoration-1 underline-offset-8 transition-colors hover:text-foreground sm:text-4xl"
+            >
+              {email}
+            </a>
+          ))}
+        </div>
         <div className="mt-8 flex flex-wrap gap-x-8 gap-y-2 font-medium">
           <a
             href={person.linkedin}
