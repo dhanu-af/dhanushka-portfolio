@@ -2,15 +2,12 @@
 
 import { useState } from "react";
 import { nav } from "@/lib/data";
-import { AnnouncementBanner } from "./announcement-banner";
 
 export function Nav() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="fixed top-0 inset-x-0 z-50">
-    <AnnouncementBanner />
-    <header className="border-b border-border bg-[#0a0a0a]/80 backdrop-blur-md">
+    <header className="fixed top-0 inset-x-0 z-50 border-b border-border bg-[#0a0a0a]/80 backdrop-blur-md">
       <div className="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
         <a href="#" className="font-serif-display text-xl">
           DK
@@ -62,6 +59,5 @@ export function Nav() {
         </nav>
       )}
     </header>
-    </div>
   );
 }

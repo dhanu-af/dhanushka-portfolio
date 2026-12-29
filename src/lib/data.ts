@@ -191,6 +191,10 @@ export type EducationEntry = {
 
 export const education: EducationEntry[] = [
   {
+    title: "CPP41419 Certificate IV in Real Estate Practice (QLD)",
+    meta: "Entry Education · Issued Apr 2026",
+  },
+  {
     title: "Diploma of Finance and Mortgage Broking Management",
     meta: "Entry Education · Sep 2025 – Apr 2026",
     description:
