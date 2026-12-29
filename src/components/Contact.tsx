@@ -1,29 +1,33 @@
-import { contact } from "@/lib/data";
+import { contact, cvPath, person } from "@/lib/data";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-28 px-6 border-t border-border">
-      <div className="mx-auto max-w-2xl text-center">
-        <p className="text-xs font-semibold tracking-[0.2em] text-gradient-gold uppercase mb-4">
-          {contact.eyebrow}
-        </p>
-        <h2 className="font-serif-display text-4xl sm:text-5xl mb-6">{contact.title}</h2>
-        <p className="text-muted mb-10">{contact.lead}</p>
-
-        <div className="flex flex-wrap items-center justify-center gap-4">
+    <section id="contact" aria-labelledby="contact-title" className="border-t border-line">
+      <div className="mx-auto max-w-6xl px-6 py-16 sm:py-24 lg:py-36">
+        <h2
+          id="contact-title"
+          className="max-w-4xl font-display text-5xl leading-[1.02] sm:text-6xl lg:text-7xl"
+        >
+          {contact.title}
+        </h2>
+        <p className="mt-6 max-w-xl text-lg leading-relaxed text-soft">{contact.lead}</p>
+        <a
+          href={`mailto:${person.email}`}
+          className="mt-10 inline-block font-display text-2xl text-gold underline decoration-1 underline-offset-8 transition-colors hover:text-foreground sm:text-4xl"
+        >
+          {person.email}
+        </a>
+        <div className="mt-8 flex flex-wrap gap-x-8 gap-y-2 font-medium">
           <a
-            href={`mailto:${contact.email}`}
-            className="inline-flex items-center rounded-full bg-gradient-gold text-black text-sm font-semibold px-6 py-3 glow-gold hover:opacity-90 transition-opacity"
-          >
-            {contact.email}
-          </a>
-          <a
-            href={contact.linkedin}
+            href={person.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full border border-border bg-card text-white text-sm font-semibold px-6 py-3 hover:bg-white/[0.06] transition-colors"
+            className="py-2 underline-offset-4 hover:text-gold hover:underline"
           >
-            LinkedIn Profile
+            LinkedIn profile
+          </a>
+          <a href={cvPath} download className="py-2 underline-offset-4 hover:text-gold hover:underline">
+            Download CV (PDF)
           </a>
         </div>
       </div>

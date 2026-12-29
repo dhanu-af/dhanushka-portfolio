@@ -1,63 +1,70 @@
 "use client";
 
-import { useState } from "react";
-import { nav } from "@/lib/data";
+import { useEffect, useState } from "react";
+import { cvPath, nav, person } from "@/lib/data";
 
 export function Nav() {
   const [open, setOpen] = useState(false);
 
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
   return (
-    <header className="fixed top-0 inset-x-0 z-50 border-b border-border bg-[#0a0a0a]/80 backdrop-blur-md">
-      <div className="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
-        <a href="#" className="font-serif-display text-xl">
-          DK
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-background/95 backdrop-blur">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-6">
+        <a href="#top" className="font-display text-xl whitespace-nowrap" onClick={() => setOpen(false)}>
+          {person.name}
         </a>
 
-        <nav className="hidden md:flex items-center gap-8 text-sm text-muted">
+        <nav aria-label="Main" className="hidden items-center gap-7 text-sm text-soft lg:flex">
           {nav.map((item) => (
-            <a key={item.href} href={item.href} className="hover:text-white transition-colors">
-              {item.label}
-            </a>
-          ))}
-        </nav>
-
-        <a
-          href="#contact"
-          className="hidden md:inline-flex items-center rounded-full bg-gradient-gold text-black text-sm font-semibold px-5 py-2 glow-gold hover:opacity-90 transition-opacity"
-        >
-          Contact
-        </a>
-
-        <button
-          aria-label="Toggle menu"
-          onClick={() => setOpen((v) => !v)}
-          className="md:hidden text-white text-2xl leading-none"
-        >
-          {open ? "×" : "☰"}
-        </button>
-      </div>
-
-      {open && (
-        <nav className="md:hidden border-t border-border px-6 py-4 flex flex-col gap-4 text-sm text-muted">
-          {nav.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              onClick={() => setOpen(false)}
-              className="hover:text-white transition-colors"
-            >
+            <a key={item.href} href={item.href} className="transition-colors hover:text-gold">
               {item.label}
             </a>
           ))}
           <a
             href="#contact"
-            onClick={() => setOpen(false)}
-            className="inline-flex items-center justify-center rounded-full bg-gradient-gold text-black text-sm font-semibold px-5 py-2"
+            className="rounded-full bg-gold px-5 py-2 font-semibold text-background transition-colors hover:bg-foreground"
           >
             Contact
           </a>
         </nav>
-      )}
+
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
+          onClick={() => setOpen((v) => !v)}
+          className="-mr-3 px-3 py-3 text-sm font-medium lg:hidden"
+        >
+          {open ? "Close" : "Menu"}
+        </button>
+      </div>
+
+      <nav
+        id="mobile-menu"
+        aria-label="Mobile"
+        hidden={!open}
+        className="border-t border-line px-6 pt-2 pb-6 lg:hidden"
+      >
+        {[...nav, { label: "Contact", href: "#contact" }].map((item) => (
+          <a
+            key={item.href}
+            href={item.href}
+            onClick={() => setOpen(false)}
+            className="block border-b border-line py-4 font-display text-2xl"
+          >
+            {item.label}
+          </a>
+        ))}
+        <a href={cvPath} download className="mt-5 block py-2 font-medium text-gold">
+          Download CV (PDF)
+        </a>
+      </nav>
     </header>
   );
 }

@@ -1,66 +1,65 @@
 import Image from "next/image";
-import { hero, heroStats } from "@/lib/data";
+import { cvPath, facts, hero, person } from "@/lib/data";
 
 export function Hero() {
   return (
-    <section className="relative pt-40 pb-28 px-6 overflow-hidden">
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-10 opacity-40"
-        style={{
-          background:
-            "radial-gradient(600px circle at 50% 0%, rgba(212,175,55,0.15), transparent 70%)",
-        }}
-      />
+    <section id="top" className="mx-auto max-w-6xl px-6 pt-28 sm:pt-36">
+      <div className="grid items-end gap-12 lg:grid-cols-[1fr_20rem] lg:gap-16">
+        <div>
+          <p className="text-gold">
+            {person.role}, {person.location}
+          </p>
+          <h1 className="mt-5 font-display text-6xl leading-[0.95] sm:text-7xl lg:text-8xl">
+            {person.name}
+          </h1>
+          <p className="mt-7 max-w-2xl font-display text-3xl leading-tight sm:text-4xl">
+            {hero.lead}
+          </p>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-gold">{hero.areas}</p>
+          <p className="mt-3 max-w-2xl leading-relaxed text-soft">{hero.sub}</p>
 
-      <div className="mx-auto max-w-3xl text-center">
+          <div className="mt-9 flex flex-wrap items-center gap-x-4 gap-y-3 text-sm font-semibold">
+            <a
+              href="#contact"
+              className="rounded-full bg-gold px-6 py-3 text-background transition-colors hover:bg-foreground"
+            >
+              Get in touch
+            </a>
+            <a
+              href="#experience"
+              className="rounded-full border border-line px-6 py-3 transition-colors hover:border-gold hover:text-gold"
+            >
+              See my work
+            </a>
+            <a href={cvPath} download className="py-3 text-gold sm:px-2 underline-offset-4 hover:underline">
+              Download CV (PDF)
+            </a>
+          </div>
+        </div>
+
         <Image
           src="/photo.jpg"
-          alt="Portrait of Dhanushka Kariyawasam"
-          width={112}
-          height={112}
-          priority
-          className="mx-auto mb-8 h-28 w-28 rounded-full object-cover border-2 border-gold-start/60"
+          alt="Dhanushka Kariyawasam"
+          width={480}
+          height={479}
+          sizes="(min-width: 1024px) 320px, 240px"
+          loading="eager"
+          fetchPriority="high"
+          className="order-first aspect-[4/5] w-44 rounded-sm object-cover sm:w-60 lg:order-none lg:w-full"
         />
-
-        <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-xs font-medium text-muted mb-8">
-          {hero.eyebrow}
-        </div>
-
-        <h1 className="font-serif-display text-5xl sm:text-6xl leading-[1.05] mb-6">
-          {hero.name}
-        </h1>
-
-        <p className="text-lg sm:text-xl text-gradient-gold font-medium mb-4">{hero.tagline}</p>
-
-        <p className="max-w-xl mx-auto text-muted leading-relaxed mb-10">{hero.sub}</p>
-
-        <div className="flex flex-wrap items-center justify-center gap-4 mb-20">
-          <a
-            href="#contact"
-            className="inline-flex items-center rounded-full bg-gradient-gold text-black text-sm font-semibold px-6 py-3 glow-gold hover:opacity-90 transition-opacity"
-          >
-            Get in touch
-          </a>
-          <a
-            href="#experience"
-            className="inline-flex items-center rounded-full border border-border bg-card text-white text-sm font-semibold px-6 py-3 hover:bg-white/[0.06] transition-colors"
-          >
-            See my work
-          </a>
-        </div>
-
-        <div className="grid grid-cols-3 gap-8 max-w-xl mx-auto">
-          {heroStats.map((stat) => (
-            <div key={stat.label}>
-              <div className="font-serif-display text-3xl sm:text-4xl text-gradient-gold mb-1">
-                {stat.value}
-              </div>
-              <div className="text-xs text-muted uppercase tracking-wide">{stat.label}</div>
-            </div>
-          ))}
-        </div>
       </div>
+
+      <dl className="mt-14 grid border-t border-line sm:grid-cols-3 sm:gap-x-10 lg:mt-20">
+        {facts.map((fact) => (
+          <div
+            key={fact.value}
+            className="flex flex-row-reverse items-baseline justify-end gap-5 border-b border-line py-4 last:border-b-0 sm:flex-col-reverse sm:gap-2 sm:border-b-0 sm:py-10"
+          >
+            <dt className="max-w-60 text-sm leading-relaxed text-muted">{fact.label}</dt>
+            <dd className="w-28 shrink-0 font-display text-2xl text-gold sm:w-auto sm:text-3xl">{fact.value}</dd>
+          </div>
+        ))}
+      </dl>
     </section>
   );
 }

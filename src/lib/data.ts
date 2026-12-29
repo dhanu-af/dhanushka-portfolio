@@ -1,350 +1,320 @@
+// Single source of truth for the website and the printable CV (/cv).
+// Dates and duties follow Dhanushka's own CV; certificate dates follow the certificates.
+
+export const siteUrl = "https://dhanushka-portfolio-theta.vercel.app";
+export const cvPath = "/Dhanushka-Kariyawasam-CV.pdf";
+
+export const person = {
+  name: "Dhanushka Kariyawasam",
+  role: "Production Supervisor & Planner",
+  location: "Gold Coast, Queensland",
+  email: "khdanushka@gmail.com",
+  linkedin: "https://www.linkedin.com/in/dhanushka-kariyawasam-473526325/",
+  languages: "English, Sinhala",
+};
+
 export const nav = [
-  { label: "About", href: "#about" },
+  { label: "Results", href: "#results" },
   { label: "Experience", href: "#experience" },
+  { label: "Systems", href: "#systems" },
   { label: "Education", href: "#education" },
-  { label: "Certifications", href: "#certifications" },
   { label: "Ventures", href: "#ventures" },
 ];
 
 export const hero = {
-  eyebrow: "Career Manifest — Est. 2011",
-  name: "Dhanushka Kariyawasam",
-  tagline: "Entrepreneur & Multi-Industry Operations Professional",
-  sub: "Building businesses across food & trade, hospitality, and finance — from Galle, Sri Lanka to the Gold Coast, Australia.",
+  lead: "I know the whole operation, from the factory floor to the finances.",
+  areas:
+    "Cleaning, production, machine setup and maintenance, troubleshooting, quality, auditing, management and operations, finance, marketing.",
+  sub: "I supervise and plan production in GMP supplement manufacturing, after 11 years in finance.",
 };
 
-export const heroStats = [
-  { value: "10+", label: "Years in Finance & Banking" },
-  { value: "2", label: "Ventures Founded" },
-  { value: "2", label: "Countries Operated In" },
+export const facts = [
+  { value: "11 months", label: "Two sections run with no reactive maintenance requests" },
+  { value: "3 lines", label: "Batch manufacturing records written from scratch" },
+  { value: "13 people", label: "Led as a finance branch manager" },
 ];
 
-export const about = {
-  paragraphs: [
-    "I'm a founder and operations professional with over a decade of experience spanning banking and finance, product-based entrepreneurship, and hospitality management. I founded DKNS Marketing in 2011, sourcing and exporting premium Sri Lankan tea and cinnamon, and later co-founded South Scooters and Daffodils Hill Cabana, a scooter rental service and vacation villa in Galle that I manage remotely from Australia.",
-    "Before entrepreneurship became my full-time focus, I spent almost 11 years at Senkadagala Finance PLC, rising to Manager and overseeing credit evaluation, recoveries, and branch operations. Since relocating to Australia, I've been broadening my skill set across food safety and quality (HACCP, GMP, ISO 22000), manufacturing operations, real estate, and mortgage broking — building a versatile, cross-industry foundation for what's next.",
-  ],
-};
-
-export type Venture = {
-  icon: string;
-  title: string;
-  meta: string;
-  description: string;
-  highlights: string[];
-  tags: string[];
-};
-
-export const ventures: Venture[] = [
+export const results = [
   {
-    icon: "🌿",
-    title: "DKNS Marketing",
-    meta: "Founder · Self-employed · Galle, Sri Lanka · Aug 2011 – Present",
-    description:
-      "A product-based business sourcing and supplying premium Sri Lankan tea and cinnamon, built on quality, authenticity, and customer satisfaction.",
-    highlights: [
-      "Sourced high-quality tea and cinnamon from trusted suppliers",
-      "Developed branding, packaging, and product positioning",
-      "Promoted products through social media and digital platforms",
-      "Managed customer inquiries, orders, and sales operations",
-    ],
-    tags: ["Product Sourcing", "Food & Beverage Business", "Branding", "Sales & Marketing"],
+    title: "Every batch documented",
+    body: "Wrote the batch manufacturing records for blending, capsule filling and pouch packing. Each batch on those three lines is now fully documented and traceable.",
   },
   {
-    icon: "🛵",
-    title: "South Scooters & Daffodils Hill Cabana",
-    meta: "Founder & Remote Operations Manager · Self-employed · Galle, Sri Lanka (Remote) · Dec 2023 – Present",
-    description:
-      "Oversee a trusted scooter rental service and a premium vacation rental villa, managing both remotely from Australia while leading local teams on the ground.",
-    highlights: [
-      "Coordinated local teams and day-to-day operations remotely",
-      "Managed online bookings, reservations, and customer communications",
-      "Oversaw fleet management, villa maintenance, and housekeeping",
-      "Developed marketing strategies to grow bookings and brand visibility",
-      "Streamlined booking processes through WhatsApp, email, and online platforms",
-    ],
-    tags: [
-      "Remote Team Management",
-      "Hospitality Management",
-      "Vacation Rental Management",
-      "Travel & Tourism",
-    ],
+    title: "Eleven months without reactive maintenance",
+    body: "Checked equipment condition every shift and acted on early signs of wear. In my first 11 months as supervisor, neither section raised a request for broken parts or reactive repairs.",
+  },
+  {
+    title: "Targets everyone can see",
+    body: "Set up a daily production schedule board, a cleaning schedule and KPI tracking, so the plan no longer lived in one person's head.",
+  },
+  {
+    title: "Cover for every machine",
+    body: "Trained a second layer of operators across capsule, blending, bottling and packaging, so one absence no longer puts a line at risk.",
+  },
+  {
+    title: "Quality checked during the run",
+    body: "Built in-process checks for operators to complete at each stage, and prepared the HACCP validation and verification records.",
+  },
+  {
+    title: "A better room to work in",
+    body: "Rearranged the capsule and blending rooms into a logical flow, with safer movement around equipment and easier cleaning.",
   },
 ];
 
 export type ExperienceEntry = {
   period: string;
-  duration: string;
-  location: string;
   title: string;
   org: string;
-  icon: string;
-  description?: string;
-  highlights?: string[];
-  tags?: string[];
+  location: string;
+  summary?: string;
+  points: string[];
 };
 
 export const experience: ExperienceEntry[] = [
   {
-    period: "Jan 2026 – Present",
-    duration: "7 mos",
-    location: "Gold Coast, Australia",
-    title: "AI Software & Web Developer",
-    org: "Freelance · Remote",
-    icon: "🤖",
-    highlights: [
-      "Design and develop AI-powered software and business automation platforms",
-      "Build modern web applications using Next.js, React, TypeScript, Tailwind CSS, and PostgreSQL",
-      "Create premium websites with responsive UI/UX and high-performance architecture",
-      "Integrate AI features such as intelligent assistants, document processing, workflow automation, and analytics",
-      "Deploy and manage applications on Vercel, including custom domains and cloud databases",
-      "Work directly with clients to gather requirements, design solutions, and deliver production-ready software",
-    ],
-    tags: [
-      "AI Development",
-      "Full-Stack Development",
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Node.js",
-      "PostgreSQL",
-      "Vercel",
-      "Figma",
-      "UI/UX Design",
-      "API Integration",
+    period: "Oct 2025 – Present",
+    title: "Production Supervisor & Planner",
+    org: "Supplement manufacturer (name on request)",
+    location: "Yatala, QLD",
+    summary: "Capsule manufacturing and blending, with support across bottling, packaging and warehouse.",
+    points: [
+      "Supervise capsule manufacturing and blending against production targets",
+      "Plan and schedule production around people, capacity, raw materials and inventory",
+      "Set up, adjust and troubleshoot capsule filling machines and bottling lines",
+      "Prepare and review SOPs, batch manufacturing records and compliance reports",
+      "Carry out HACCP validation and verification, and support audits and corrective actions",
+      "Train operators in SOPs, GMP, safety and machine operation",
+      "Work with QA, QC, warehouse and maintenance to improve efficiency",
     ],
   },
   {
-    period: "Oct 2025 – Present",
-    duration: "1 yr 2 mos",
-    location: "Yatala, Gold Coast, AU",
-    title: "Production Supervisor & Planner",
-    org: "Full-time · On-site",
-    icon: "🏭",
-    highlights: [
-      "Supervise capsule manufacturing and blending, ensuring production targets are achieved",
-      "Plan and schedule production, coordinating workforce, capacity, raw materials, and inventory across cross-functional departments",
-      "Monitor production KPIs and drive continuous improvement in efficiency, filling accuracy, and equipment performance",
-      "Perform bottling line setup, machine troubleshooting, parameter adjustments, and operational improvements",
-      "Operate and monitor automatic capsule filling machines for capsule production",
-      "Support packaging operations and warehouse activities including material movement and inventory handling",
-      "Possess basic knowledge of gummy manufacturing equipment and gummy production processes",
-      "Conduct machine setup, cleaning, maintenance, reassembly, and troubleshooting to minimise downtime",
-      "Prepare and review SOPs, BMRs, batch records, production documentation, and compliance reports",
-      "Participate in production planning, scheduling, and coordination with cross-functional departments",
-      "Conduct HACCP validation and verification activities to maintain food/pharmaceutical safety standards",
-      "Ensure all manufacturing activities comply with GMP, safety, and quality requirements",
-      "Collaborate with QA, QC, Warehouse, Maintenance, and Production teams to improve operational efficiency",
-      "Train employees on SOPs, GMP requirements, safety procedures, and machine operation",
-      "Assist with audits, corrective actions, and continuous improvement initiatives",
+    period: "Jan 2026 – Present",
+    title: "AI Software & Web Developer",
+    org: "Freelance",
+    location: "Remote",
+    summary: "Independent work alongside my production role.",
+    points: [
+      "Design and build web applications and AI tools, mainly for manufacturing operations",
+      "Connect software to sensors, scales and controllers on the production floor",
+      "Take projects from requirements through to live deployment",
     ],
   },
   {
     period: "Oct 2024 – Oct 2025",
-    duration: "1 yr 1 mo",
-    location: "Yatala, Gold Coast, AU",
     title: "Production Operator",
-    org: "BJP Laboratories · Full-time · On-site",
-    icon: "🏭",
-    description:
-      "Operated and monitored automatic capsule machines (NJP 2500, NJP 3800, NJP 500, S40 EN, NSF 600, Ultra 8 II), including powder and liquid capsule lines, ensuring smooth production.",
-    highlights: [
-      "Performed machine setup, cleaning, reassembly, and maintenance",
-      "Executed dispensing, mixing, and sorting in compliance with Good Manufacturing Practices (GMP)",
-      "Sampled and handled raw materials; dispensed, mixed, and blended pharmaceutical ingredients",
-      "Assisted in troubleshooting machinery to minimize downtime",
+    org: "BJP Laboratories",
+    location: "Yatala, QLD",
+    summary: "TGA-regulated pharmaceutical manufacturing.",
+    points: [
+      "Ran automatic powder and liquid capsule machines, including NJP 500, NJP 2500, NJP 3800, S40 EN, NSF 600 and Ultra 8 II",
+      "Dispensed, weighed, sieved, milled, granulated and blended raw materials under GMP",
+      "Tested product for disintegration, hardness, friability, moisture and viscosity",
+      "Carried out ATP, pH and water activity testing, plus in-process and finished product checks",
+      "Set up, cleaned, reassembled and maintained machines, and kept batch and test records",
     ],
   },
   {
-    period: "Mar 2018 – Aug 2024",
-    duration: "6 yrs 6 mos",
+    period: "2016 – 2022",
+    title: "Branch Manager",
+    org: "Senkadagala Finance PLC",
     location: "Deniyaya, Sri Lanka",
-    title: "Manager",
-    org: "Senkadagala Finance PLC · Full-time · On-site",
-    icon: "🏦",
-    highlights: [
-      "Supervised inspections, credit appraisal, and credit investigation/evaluation",
-      "Managed customer evaluation activities: repayment capacity, earning capacity, business position, and account turnover",
-      "Handled recoveries and RMV transaction procedures, and all other credit functions",
-      "Managed and motivated marketing executives; organized training programs",
-      "Drove leasing and hire purchase targets, business promotions, and business introducer appointments",
-      "Oversaw all branch administration policies and procedures",
+    points: [
+      "Managed daily branch operations and led a team of 13",
+      "Assessed credit and risk, and approved loan and lease applications",
+      "Set and delivered branch strategy, targets and marketing",
+      "Oversaw recoveries, cash flow, accounts and regulatory compliance",
+      "Reported branch performance to senior management",
     ],
   },
   {
-    period: "Dec 2013 – Mar 2018",
-    duration: "4 yrs 4 mos",
-    location: "Galle, Sri Lanka",
+    period: "2011 – 2016",
     title: "Senior Executive",
-    org: "Senkadagala Finance PLC · Full-time · On-site",
-    icon: "🏦",
-    tags: ["General Office Work", "Marketing"],
+    org: "Senkadagala Finance PLC",
+    location: "Galle, Sri Lanka",
+    points: [
+      "Processed loan applications and carried out credit assessments",
+      "Managed loan portfolios and repayments",
+    ],
   },
 ];
 
-export type EducationEntry = {
-  title: string;
-  meta: string;
-  description?: string;
-};
+export type SystemStatus = "Live" | "Pilot" | "Prototype";
 
-export const education: EducationEntry[] = [
+export const systemsIntro =
+  "I design these tools around problems I see on the floor, and build them using AI-assisted development. Each one is marked with how far along it is.";
+
+export const systems: {
+  name: string;
+  status: SystemStatus;
+  body: string;
+  href?: string;
+}[] = [
   {
-    title: "CPP41419 Certificate IV in Real Estate Practice (QLD)",
-    meta: "Entry Education · Issued Apr 2026",
+    name: "Master Planner",
+    status: "Live",
+    body: "Production planning by purchase order. Works back from the customer's date through each step, and checks materials and capacity.",
   },
   {
-    title: "Diploma of Finance and Mortgage Broking Management",
-    meta: "Entry Education · Sep 2025 – Apr 2026",
-    description:
-      "Practical case studies in lending and mortgage assessment, including client profiling, loan structuring, and compliance requirements.",
+    name: "Ask Dhanu",
+    status: "Live",
+    body: "A searchable library of manufacturing machine problems and their fixes, drawn from practical experience.",
+    href: "https://fixwise-iota.vercel.app",
   },
   {
-    title: "Certificate III in Civil Construction",
-    meta: "Final Trim Training · May 2025 – Jun 2025",
-    description:
-      "Construction management fundamentals, forklift operation, high-risk work management, and civil construction safety.",
+    name: "BIOMETRIX",
+    status: "Live",
+    body: "Fingerprint attendance terminal and workforce platform covering shifts, breaks and reports.",
   },
   {
-    title: "Diploma in Professional Human Resource Management",
-    meta: "Chartered Institute of Personnel Management (CIPM) · Jan 2015 – Nov 2015 · Grade: Merit Pass",
-    description:
-      "Workforce planning, recruitment and selection, reward management, employee relations, performance management, and change management.",
+    name: "DKNS Scale",
+    status: "Live",
+    body: "Guided raw material weighing. Readings come straight from a digital load cell, so operators never type a weight.",
   },
   {
-    title: "Diploma in Business Finance & Bank Management",
-    meta: "Institute of Bankers of Sri Lanka (IBSL) · Jan 2014 – Aug 2014 · Grade: Merit",
-    description:
-      "Management for financial organizations, leasing and insurance, project appraisal and financing, strategic planning for finance and banking.",
+    name: "PowerPulse",
+    status: "Live",
+    body: "Detects power failures on site and sends alerts when power is lost and when it returns.",
   },
   {
-    title: "Advanced Certificate Course in Marketing Management",
-    meta: "National Institute of Business Management (NIBM) · Jul 2012 – Mar 2013 · Grade: B+ Merit",
-    description:
-      "Marketing concepts, consumer behaviour and branding, service and electronic marketing, and promotional practices.",
+    name: "Line Monitor",
+    status: "Pilot",
+    body: "Sensor-based run, stop and output tracking for OEE, starting with one bottling line.",
   },
   {
-    title: "Advanced Level, Commerce Stream",
-    meta: "St. Aloysius' College · Jan 1996 – Aug 2009",
-    description: "Business Studies, Accounting, and Economics.",
+    name: "Desiccant Dosing",
+    status: "Prototype",
+    body: "ESP32 and pneumatic add-on that doses one sachet per pouch. Bench tested, not yet commissioned on a machine.",
   },
 ];
 
-export const certifications = [
+export const capabilities = [
   {
-    title: "Internal Food Safety Auditor ISO 22000:2018 & ISO 19011:2018",
-    meta: "SAI Global · Issued Jun 2026 · Expires Jun 2036",
+    title: "Machinery, hands-on",
+    items: [
+      "Powder and liquid capsule filling",
+      "Powder blending",
+      "Automatic bottling lines",
+      "Pouch packaging",
+      "Sieving, milling and dry granulation",
+      "Setup, cleaning, maintenance and troubleshooting",
+    ],
   },
-  { title: "Food Safety Culture — Manager Course", meta: "SAI Global · Issued May 2026" },
-  { title: "GMP for Food Safety and ISO 22000", meta: "GxP Training · Issued Jun 2026 · Expires Jan 2027" },
-  { title: "CPP41419 Certificate IV in Real Estate Practice (QLD)", meta: "Entry Education · Issued Apr 2026" },
-  { title: "HACCP Validation and Verification", meta: "Intertek SAI Global · Issued Apr 2026" },
-  { title: "Diploma of Finance and Mortgage Broking Management", meta: "Entry Education · Issued Apr 2026" },
-  { title: "Quality Control Training", meta: "Intertek SAI Global · Issued Jan 2026" },
-  { title: "Creating a Strong Food Safety Culture through Leading Change", meta: "SAI Global" },
-  { title: "FBPAUD4001 – Assess Compliance with Food Safety Programs", meta: "SAI Global" },
-  { title: "Online Allergen Management", meta: "SAI Global" },
-  { title: "Online HACCP Refresher", meta: "SAI Global" },
-  { title: "Forklift Certification", meta: "Final Trim Training · Issued Jun 2025" },
   {
-    title: "Principles and Applications of HACCP",
-    meta: "Intertek SAI Global · Issued Jan 2026 · Expires Jan 2031",
+    title: "Machinery, working knowledge",
+    items: ["Tablet compression", "Sachet and single-serve packing", "Gummy manufacturing"],
+  },
+  {
+    title: "Production management",
+    items: [
+      "Planning and scheduling",
+      "Workforce and capacity planning",
+      "Inventory and raw materials",
+      "KPI monitoring",
+      "Training and team leadership",
+    ],
+  },
+  {
+    title: "Quality and food safety",
+    items: [
+      "GMP, SOPs and batch records",
+      "HACCP and ISO 22000",
+      "Internal auditing",
+      "Root cause and corrective action",
+      "Allergen management",
+    ],
+  },
+  {
+    title: "Finance and business",
+    items: [
+      "Credit and risk assessment",
+      "Branch management",
+      "Budgets and targets",
+      "Mortgage broking",
+      "Sales and marketing",
+    ],
+  },
+  {
+    title: "Technology",
+    items: [
+      "Next.js, React, TypeScript",
+      "PostgreSQL and Vercel",
+      "ESP32, sensors and load cells",
+      "AI tools and automation",
+      "3D design and prototyping",
+    ],
   },
 ];
 
-export const skillGroups = [
+export type Credential = { title: string; org: string; date?: string };
+
+export const education: { group: string; items: Credential[] }[] = [
   {
-    category: "Technology & Development",
-    tags: [
-      "AI Development",
-      "Full-Stack Development",
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Node.js",
-      "PostgreSQL",
-      "Vercel",
-      "Figma",
-      "UI/UX Design",
-      "API Integration",
+    group: "Australia",
+    items: [
+      { title: "FNS50322 Diploma of Finance and Mortgage Broking Management", org: "Entry Education", date: "2026" },
+      { title: "CPP41419 Certificate IV in Real Estate Practice (QLD)", org: "Entry Education", date: "2026" },
+      { title: "Certificate III in Civil Construction", org: "Final Trim Training", date: "2025" },
     ],
   },
   {
-    category: "Business & Entrepreneurship",
-    tags: [
-      "Product Sourcing",
-      "Food & Beverage Business",
-      "Branding",
-      "Sales & Marketing",
-      "Customer Engagement",
-      "Business Development",
-      "Business Strategy",
+    group: "Sri Lanka",
+    items: [
+      {
+        title: "Diploma in Professional Human Resource Management, Merit",
+        org: "Chartered Institute of Personnel Management (CIPM)",
+        date: "2015",
+      },
+      {
+        title: "Diploma in Business Finance & Bank Management, Merit",
+        org: "Institute of Bankers of Sri Lanka (IBSL)",
+        date: "2014",
+      },
+      {
+        title: "Advanced Certificate Course in Marketing Management, Merit",
+        org: "National Institute of Business Management (NIBM)",
+        date: "2013",
+      },
+      { title: "G.C.E. Advanced Level, Commerce", org: "St. Aloysius' College, Galle", date: "2009" },
     ],
   },
+];
+
+export const certifications: Credential[] = [
   {
-    category: "Operations & Hospitality",
-    tags: [
-      "Remote Team Management",
-      "Operations Management",
-      "Hospitality Management",
-      "Vacation Rental Management",
-      "Fleet Management",
-      "Customer Experience",
-      "Online Booking Management",
-      "Travel & Tourism",
-    ],
+    title: "Online Internal Food Safety Auditor – ISO 22000:2018 and ISO 19011:2018",
+    org: "SAI Global",
+    date: "Aug 2026",
   },
   {
-    category: "Finance & Banking",
-    tags: [
-      "Financial Analysis",
-      "Administration",
-      "Credit Evaluation",
-      "Risk Assessment",
-      "Mortgage Broking",
-      "CRM",
-    ],
+    title: "FBPAUD4001 Assess Compliance with Food Safety Programs (Statement of Attainment)",
+    org: "SAI Global",
+    date: "Aug 2026",
+  },
+  { title: "Online Allergen Management", org: "SAI Global", date: "Jun 2026" },
+  { title: "GMP for Food Safety and ISO 22000", org: "GxP Training", date: "Jun 2026" },
+  { title: "Online Food Safety Culture – Managers Course", org: "SAI Global", date: "May 2026" },
+  { title: "Online HACCP Validation and Verification", org: "SAI Global", date: "Apr 2026" },
+  { title: "Online HACCP Refresher", org: "SAI Global", date: "Jan 2026" },
+  { title: "Principles and Applications of HACCP", org: "SAI Global", date: "Jan 2026" },
+  { title: "Quality Control", org: "SAI Global", date: "Jan 2026" },
+  { title: "Creating a Strong Food Safety Culture through Leading Change", org: "SAI Global" },
+  { title: "Forklift Certification", org: "Final Trim Training", date: "Jun 2025" },
+];
+
+export const ventures = [
+  {
+    title: "DKNS Marketing",
+    meta: "Founder, since 2011",
+    body: "Sources and supplies premium Sri Lankan tea and cinnamon. I set up the supplier relationships, branding, packaging and sales.",
   },
   {
-    category: "HR & Management",
-    tags: ["Human Resources (HR)", "Strategic HR Planning"],
-  },
-  {
-    category: "Quality, Safety & Manufacturing",
-    tags: [
-      "Manufacturing",
-      "Production Planning & Scheduling",
-      "Production Supervision",
-      "Workforce & Capacity Planning",
-      "Batch Production Management",
-      "Inventory & Raw Material Management",
-      "Production KPI Monitoring",
-      "Machine Setup & Troubleshooting",
-      "Production Equipment",
-      "GMP",
-      "ISO 22000",
-      "HACCP Compliance",
-      "Food Safety",
-      "Quality Assurance",
-      "Internal Audits",
-    ],
-  },
-  {
-    category: "Trades & Compliance",
-    tags: ["Forklift Operation", "Construction Safety"],
+    title: "South Scooters & Daffodils Hill Cabana",
+    meta: "Founder, since 2023",
+    body: "Scooter rental and a holiday villa in Galle, Sri Lanka. A local team runs both day to day, and I oversee them from Australia.",
   },
 ];
 
 export const contact = {
-  eyebrow: "Correspondence",
-  title: "Get in Touch",
-  lead: "Interested in working together, sourcing Sri Lankan tea & cinnamon, booking a stay, or just want to connect?",
-  email: "khdanushka@gmail.com",
-  linkedin: "https://www.linkedin.com/in/dhanushka-kariyawasam-473526325/",
-};
-
-export const footer = {
-  text: "Based in Gold Coast, Australia & Galle, Sri Lanka.",
+  title: "Let's talk about your production floor.",
+  lead: "Email is the quickest way to reach me. I'm happy to walk through any of this in person or on a call.",
 };
