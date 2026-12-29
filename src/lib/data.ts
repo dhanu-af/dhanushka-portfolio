@@ -377,9 +377,9 @@ export const ventures = [
     body: "Sources and supplies premium Sri Lankan tea and cinnamon. I set up the supplier relationships, branding, packaging and sales.",
   },
   {
-    title: "South Scooters & Daffodils Hill Cabana",
+    title: "South Scooters",
     meta: "Founder, since 2023",
-    body: "Scooter rental and a holiday villa in Galle, Sri Lanka. A local team runs both day to day, and I oversee them from Australia.",
+    body: "Scooter rental in Galle, Sri Lanka. A local team runs it day to day, and I oversee it from Australia.",
   },
 ];
 
