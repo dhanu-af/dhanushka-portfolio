@@ -49,14 +49,14 @@ export function Hero() {
         />
       </div>
 
-      <dl className="mt-14 grid border-t border-line sm:grid-cols-3 sm:gap-x-10 lg:mt-20">
+      <dl className="mt-14 grid border-t border-line sm:grid-cols-2 sm:gap-x-10 lg:grid-cols-4 lg:mt-20">
         {facts.map((fact) => (
           <div
             key={fact.value}
-            className="flex flex-row-reverse items-baseline justify-end gap-5 border-b border-line py-4 last:border-b-0 sm:flex-col-reverse sm:gap-2 sm:border-b-0 sm:py-10"
+            className="flex flex-row-reverse items-baseline justify-end gap-5 border-b border-line py-4 last:border-b-0 sm:flex-col-reverse sm:gap-2 sm:border-b-0 sm:py-6 lg:py-10"
           >
             <dt className="max-w-60 text-sm leading-relaxed text-muted">{fact.label}</dt>
-            <dd className="w-28 shrink-0 font-display text-2xl text-gold sm:w-auto sm:text-3xl">{fact.value}</dd>
+            <dd className="w-16 shrink-0 font-display text-3xl text-gold sm:w-auto sm:text-5xl">{fact.value}</dd>
           </div>
         ))}
       </dl>

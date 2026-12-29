@@ -25,14 +25,15 @@ export const nav = [
 export const hero = {
   lead: "I know the whole operation, from the factory floor to the finances.",
   areas:
-    "Facility, production, machine setup and maintenance, troubleshooting, quality, auditing, management and operations, finance, marketing.",
+    "Facility, production, machine setup and maintenance, troubleshooting, warehouse and forklift operations, quality assurance and control, food safety auditing, management and operations, finance, marketing.",
   sub: "After 11 years in finance, rising to branch manager, I moved into manufacturing. Today I supervise and plan GMP production with a financier's eye for cost, risk and results.",
 };
 
 export const facts = [
-  { value: "11 months", label: "Two sections run with no reactive maintenance requests" },
-  { value: "3 lines", label: "Batch manufacturing records written from scratch" },
-  { value: "13 people", label: "Led as a finance branch manager" },
+  { value: "Zero", label: "Reactive maintenance requests in 11 months, across the two sections I supervised" },
+  { value: "10", label: "Food safety and quality certificates, including internal auditor training" },
+  { value: "13", label: "People led as a finance branch manager" },
+  { value: "30+", label: "Software projects, from factory planning to finance and tax" },
 ];
 
 export const results = [
