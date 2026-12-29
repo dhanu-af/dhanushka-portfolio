@@ -16,11 +16,11 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <About />
-        <Ventures />
         <Experience />
         <Education />
         <Certifications />
         <Skills />
+        <Ventures />
         <Contact />
       </main>
       <Footer />

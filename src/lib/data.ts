@@ -1,9 +1,9 @@
 export const nav = [
   { label: "About", href: "#about" },
-  { label: "Ventures", href: "#ventures" },
   { label: "Experience", href: "#experience" },
   { label: "Education", href: "#education" },
   { label: "Certifications", href: "#certifications" },
+  { label: "Ventures", href: "#ventures" },
 ];
 
 export const hero = {

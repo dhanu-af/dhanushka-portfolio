@@ -43,7 +43,7 @@ export function Hero() {
             Get in touch
           </a>
           <a
-            href="#ventures"
+            href="#experience"
             className="inline-flex items-center rounded-full border border-border bg-card text-white text-sm font-semibold px-6 py-3 hover:bg-white/[0.06] transition-colors"
           >
             See my work
