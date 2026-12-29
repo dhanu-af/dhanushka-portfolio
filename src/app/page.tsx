@@ -45,10 +45,10 @@ export default function Home() {
         <Hero />
         <Results />
         <Experience />
-        <Systems />
-        <Capabilities />
         <Education />
+        <Capabilities />
         <Ventures />
+        <Systems />
         <Contact />
       </main>
       <Footer />

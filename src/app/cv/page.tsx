@@ -74,16 +74,6 @@ export default function CvPage() {
         </section>
       ))}
 
-      <h2 className={h2}>Skills</h2>
-      {capabilities.map((g) => (
-        <p key={g.title} className="mb-1 break-inside-avoid">
-          <strong>{g.title}:</strong> {g.items.join("; ")}
-        </p>
-      ))}
-      <p>
-        <strong>Languages:</strong> {person.languages}
-      </p>
-
       <h2 className={h2}>Education</h2>
       <ul className={list}>
         {education.flatMap((g) => g.items).map((c) => (
@@ -104,6 +94,28 @@ export default function CvPage() {
         ))}
       </ul>
 
+      <h2 className={h2}>Skills</h2>
+      {capabilities.map((g) => (
+        <p key={g.title} className="mb-1 break-inside-avoid">
+          <strong>{g.title}:</strong> {g.items.join("; ")}
+        </p>
+      ))}
+      <p>
+        <strong>Languages:</strong> {person.languages}
+      </p>
+
+      <h2 className={h2}>Ventures</h2>
+      <ul className={list}>
+        {ventures.map((v) => (
+          <li key={v.title}>
+            <strong>
+              {v.title} ({v.meta.toLowerCase()}).
+            </strong>{" "}
+            {v.body}
+          </li>
+        ))}
+      </ul>
+
       <h2 className={h2}>Independent software and engineering projects</h2>
       <ul className={list}>
         {systems.map((s) => (
@@ -119,18 +131,6 @@ export default function CvPage() {
         <strong>{moreSystemsTitle}.</strong> {moreSystemsNote}{" "}
         {moreSystems.map((m) => `${m.industry}: ${m.items}.`).join(" ")}
       </p>
-
-      <h2 className={h2}>Ventures</h2>
-      <ul className={list}>
-        {ventures.map((v) => (
-          <li key={v.title}>
-            <strong>
-              {v.title} ({v.meta.toLowerCase()}).
-            </strong>{" "}
-            {v.body}
-          </li>
-        ))}
-      </ul>
 
       <p className="mt-5">References available on request.</p>
     </main>

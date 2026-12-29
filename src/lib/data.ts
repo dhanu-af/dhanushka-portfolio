@@ -17,9 +17,9 @@ export const person = {
 export const nav = [
   { label: "Results", href: "#results" },
   { label: "Experience", href: "#experience" },
-  { label: "Systems", href: "#systems" },
   { label: "Education", href: "#education" },
   { label: "Ventures", href: "#ventures" },
+  { label: "Systems", href: "#systems" },
 ];
 
 export const hero = {
@@ -42,7 +42,7 @@ export const results = [
   },
   {
     title: "Eleven months without reactive maintenance",
-    body: "Checked equipment condition every shift and acted on early signs of wear. In my 11 months as Blending & Capsule Supervisor, neither section raised a request for broken parts or reactive repairs.",
+    body: "Checked equipment condition every shift and acted on early signs of wear. In my 11 months as Encapsulation & Blending Supervisor, neither section raised a request for broken parts or reactive repairs.",
   },
   {
     title: "Targets everyone can see",
@@ -77,7 +77,7 @@ export const experience: ExperienceEntry[] = [
     title: "Production Supervisor & Planner",
     org: "Supplement manufacturer (name on request)",
     location: "Yatala, QLD",
-    summary: "Promoted from Blending & Capsule Supervisor.",
+    summary: "Promoted from Encapsulation & Blending Supervisor.",
     points: [
       "Plan and schedule production around people, capacity, raw materials and inventory",
       "Supervise production against targets and track KPIs",
@@ -86,16 +86,23 @@ export const experience: ExperienceEntry[] = [
   },
   {
     period: "Oct 2025 – Aug 2026",
-    title: "Blending & Capsule Supervisor",
+    title: "Encapsulation & Blending Supervisor",
     org: "Same supplement manufacturer",
     location: "Yatala, QLD",
-    summary: "Capsule manufacturing and blending, with support across bottling, packaging and warehouse.",
     points: [
-      "Supervised capsule manufacturing and blending against production targets",
-      "Set up, adjusted and troubleshot capsule filling machines and bottling lines",
-      "Prepared and reviewed SOPs, batch manufacturing records and compliance reports",
-      "Carried out HACCP validation and verification, and supported audits and corrective actions",
-      "Trained operators in SOPs, GMP, safety and machine operation",
+      "Supervised capsule manufacturing and blending to achieve production targets",
+      "Set up bottling lines, adjusted parameters, resolved machine faults and improved operations",
+      "Operated and monitored automatic capsule filling machines",
+      "Carried out machine setup, cleaning, maintenance, reassembly and troubleshooting to minimise downtime",
+      "Supported packaging and warehouse work, including material movement and inventory handling",
+      "Prepared and reviewed SOPs, batch manufacturing records, production documents and compliance reports",
+      "Took part in production planning, scheduling and coordination across departments",
+      "Conducted HACCP validation and verification to maintain food and pharmaceutical safety standards",
+      "Ensured manufacturing met GMP, safety and quality requirements",
+      "Worked with QA, QC, warehouse, maintenance and production teams to improve efficiency",
+      "Trained employees in SOPs, GMP, safety procedures and machine operation",
+      "Assisted with audits, corrective actions and continuous improvement",
+      "Gained basic knowledge of gummy manufacturing equipment and processes",
     ],
   },
   {
@@ -172,6 +179,12 @@ export const systems: {
     href: "https://www.askdhanu.com",
   },
   {
+    name: "Dhanu Audit",
+    status: "Live",
+    body: "Food safety auditing site with AuditOS, a workspace that keeps audit plans, evidence, findings and corrective actions together.",
+    href: "https://www.dhanuaudit.com",
+  },
+  {
     name: "BIOMETRIX",
     status: "Live",
     body: "Fingerprint attendance terminal and workforce platform covering shifts, breaks and reports.",
@@ -217,7 +230,6 @@ export const moreSystems: { industry: string; items: string }[] = [
     items:
       "Shift KPI and OEE sheets, batch and order calculator, floor attendance and rosters, production schedule board, manufacturing ERP, blending and capsule operations, facility quality management, AI camera monitoring",
   },
-  { industry: "Food safety", items: "Audit and compliance platform" },
   { industry: "Lending", items: "Finance offer marketplace" },
   { industry: "Real estate", items: "Property platforms for Australia and Sri Lanka" },
   { industry: "Transport", items: "Taxi booking and goods delivery marketplace" },
